@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://baggottsbots.github.io/generalstoredaufuskie-com/sitemap.xml
+Sitemap: https://generalstoredaufuskie.com/sitemap.xml
